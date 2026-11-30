@@ -1,21 +1,22 @@
 OpenClaw cloud verification
-time: 2026-11-30T05:00:07Z
+time: 2026-11-30T20:37:27Z
 
 local /health      : HTTP 200  {"ok":true,"status":"live"}
 local dashboard    : HTTP 200  39218 bytes
-public URL         : (not detected)
+public /health     : HTTP 000  
+public dashboard   : HTTP 000
 
 websocket probe    :
   OK    /ws
 
 processes:
-  pid=2351 rss=1272696KB up=01:40 openclaw-gateway 
-  pid=2435 rss=112560KB up=01:33 /opt/hostedtoolcache/node/24.22.3/x64/bin/node /opt/hostedtoolcache/node/24.22.3/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
-  pid=2400 rss=95776KB up=01:36 /opt/hostedtoolcache/node/24.22.3/x64/bin/node /opt/hostedtoolcache/node/24.22.3/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
-  pid=2417 rss=86856KB up=01:35 /opt/hostedtoolcache/node/24.22.3/x64/bin/node /opt/hostedtoolcache/node/24.22.3/x64/lib/node_modules/openclaw/dist/infra/sqlite-readonly-location.worker.js
-  pid=2655 rss=34784KB up=00:00 cloudflared tunnel
-  pid=2645 rss=3640KB up=00:00 bash /home/runner/.openclaw/keepalive.sh
+  pid=2337 rss=1448704KB up=00:08 openclaw-gateway 
+  pid=2418 rss=112476KB up=00:03 /opt/hostedtoolcache/node/24.22.3/x64/bin/node /opt/hostedtoolcache/node/24.22.3/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
+  pid=2385 rss=95728KB up=00:05 /opt/hostedtoolcache/node/24.22.3/x64/bin/node /opt/hostedtoolcache/node/24.22.3/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
+  pid=2399 rss=88520KB up=00:05 /opt/hostedtoolcache/node/24.22.3/x64/bin/node /opt/hostedtoolcache/node/24.22.3/x64/lib/node_modules/openclaw/dist/infra/sqlite-readonly-location.worker.js
+  pid=2429 rss=40028KB up=00:03 cloudflared tunnel
+  pid=2479 rss=3680KB up=00:00 bash /home/runner/.openclaw/keepalive.sh
 
 memory:
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       2.2Gi        11Gi        47Mi       2.2Gi        13Gi
+Mem:            15Gi       2.4Gi        11Gi        45Mi       2.2Gi        13Gi

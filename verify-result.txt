@@ -1,22 +1,22 @@
 OpenClaw cloud verification
-time: 2026-12-10T01:56:25Z
+time: 2026-12-10T19:02:42Z
 
 local /health      : HTTP 200  {"ok":true,"status":"live"}
 local dashboard    : HTTP 200  39218 bytes
-public /health     : HTTP 200  {"ok":true,"status":"live"}
-public dashboard   : HTTP 200
+public /health     : HTTP 000  
+public dashboard   : HTTP 000
 
 websocket probe    :
   OK    /ws
 
 processes:
-  pid=2632 rss=1591832KB up=00:17 openclaw-gateway 
-  pid=2716 rss=118976KB up=00:08 /opt/hostedtoolcache/node/24.22.3/x64/bin/node /opt/hostedtoolcache/node/24.22.3/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
-  pid=2680 rss=95832KB up=00:12 /opt/hostedtoolcache/node/24.22.3/x64/bin/node /opt/hostedtoolcache/node/24.22.3/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
-  pid=2698 rss=88672KB up=00:11 /opt/hostedtoolcache/node/24.22.3/x64/bin/node /opt/hostedtoolcache/node/24.22.3/x64/lib/node_modules/openclaw/dist/infra/sqlite-readonly-location.worker.js
-  pid=2742 rss=40984KB up=00:07 cloudflared tunnel
-  pid=2793 rss=3676KB up=00:01 bash /home/runner/.openclaw/keepalive.sh
+  pid=2802 rss=1457292KB up=00:16 openclaw-gateway 
+  pid=2885 rss=84232KB up=00:10 /opt/hostedtoolcache/node/24.23.0/x64/bin/node /opt/hostedtoolcache/node/24.23.0/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
+  pid=2864 rss=77704KB up=00:12 /opt/hostedtoolcache/node/24.23.0/x64/bin/node /opt/hostedtoolcache/node/24.23.0/x64/lib/node_modules/openclaw/dist/infra/sqlite-readonly-location.worker.js
+  pid=2850 rss=71744KB up=00:13 /opt/hostedtoolcache/node/24.23.0/x64/bin/node /opt/hostedtoolcache/node/24.23.0/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
+  pid=2949 rss=39836KB up=00:06 cloudflared tunnel
+  pid=2972 rss=3652KB up=00:00 bash /home/runner/.openclaw/keepalive.sh
 
 memory:
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       2.6Gi        11Gi        47Mi       2.2Gi        13Gi
+Mem:            15Gi       2.5Gi        11Gi        47Mi       2.2Gi        13Gi

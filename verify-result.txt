@@ -1,22 +1,21 @@
 OpenClaw cloud verification
-time: 2026-12-10T19:02:42Z
+time: 2026-12-11T09:57:22Z
 
 local /health      : HTTP 200  {"ok":true,"status":"live"}
 local dashboard    : HTTP 200  39218 bytes
-public /health     : HTTP 000  
-public dashboard   : HTTP 000
+public URL         : (not detected)
 
 websocket probe    :
   OK    /ws
 
 processes:
-  pid=2802 rss=1457292KB up=00:16 openclaw-gateway 
-  pid=2885 rss=84232KB up=00:10 /opt/hostedtoolcache/node/24.23.0/x64/bin/node /opt/hostedtoolcache/node/24.23.0/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
-  pid=2864 rss=77704KB up=00:12 /opt/hostedtoolcache/node/24.23.0/x64/bin/node /opt/hostedtoolcache/node/24.23.0/x64/lib/node_modules/openclaw/dist/infra/sqlite-readonly-location.worker.js
-  pid=2850 rss=71744KB up=00:13 /opt/hostedtoolcache/node/24.23.0/x64/bin/node /opt/hostedtoolcache/node/24.23.0/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
-  pid=2949 rss=39836KB up=00:06 cloudflared tunnel
-  pid=2972 rss=3652KB up=00:00 bash /home/runner/.openclaw/keepalive.sh
+  pid=2571 rss=1204568KB up=01:40 openclaw-gateway 
+  pid=2655 rss=111876KB up=01:31 /opt/hostedtoolcache/node/24.22.3/x64/bin/node /opt/hostedtoolcache/node/24.22.3/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
+  pid=2622 rss=95452KB up=01:35 /opt/hostedtoolcache/node/24.22.3/x64/bin/node /opt/hostedtoolcache/node/24.22.3/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
+  pid=2636 rss=88832KB up=01:34 /opt/hostedtoolcache/node/24.22.3/x64/bin/node /opt/hostedtoolcache/node/24.22.3/x64/lib/node_modules/openclaw/dist/infra/sqlite-readonly-location.worker.js
+  pid=2868 rss=35340KB up=00:00 cloudflared tunnel
+  pid=2859 rss=3792KB up=00:00 bash /home/runner/.openclaw/keepalive.sh
 
 memory:
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       2.5Gi        11Gi        47Mi       2.2Gi        13Gi
+Mem:            15Gi       2.2Gi        11Gi        47Mi       2.2Gi        13Gi

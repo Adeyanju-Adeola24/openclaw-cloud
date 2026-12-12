@@ -1,1 +1,1 @@
-(no quick-tunnel URL detected - check /home/runner/.openclaw/tunnel.log)
+https://necessity-obligation-accept-improvements.trycloudflare.com

@@ -1,22 +1,22 @@
 OpenClaw cloud verification
-time: 2026-12-19T02:59:39Z
+time: 2026-12-19T09:45:11Z
 
 local /health      : HTTP 200  {"ok":true,"status":"live"}
 local dashboard    : HTTP 200  39218 bytes
-public /health     : HTTP 200  {"ok":true,"status":"live"}
+public /health     : HTTP 000  
 public dashboard   : HTTP 200
 
 websocket probe    :
   OK    /ws
 
 processes:
-  pid=2792 rss=1522352KB up=00:17 openclaw-gateway 
-  pid=2876 rss=112892KB up=00:08 /opt/hostedtoolcache/node/24.24.0/x64/bin/node /opt/hostedtoolcache/node/24.24.0/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
-  pid=2855 rss=77696KB up=00:12 /opt/hostedtoolcache/node/24.24.0/x64/bin/node /opt/hostedtoolcache/node/24.24.0/x64/lib/node_modules/openclaw/dist/infra/sqlite-readonly-location.worker.js
-  pid=2841 rss=72512KB up=00:13 /opt/hostedtoolcache/node/24.24.0/x64/bin/node /opt/hostedtoolcache/node/24.24.0/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
-  pid=2911 rss=40996KB up=00:07 cloudflared tunnel
-  pid=2964 rss=3672KB up=00:01 bash /home/runner/.openclaw/keepalive.sh
+  pid=2267 rss=1472392KB up=00:16 openclaw-gateway 
+  pid=2351 rss=85912KB up=00:09 /opt/hostedtoolcache/node/24.24.0/x64/bin/node /opt/hostedtoolcache/node/24.24.0/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
+  pid=2329 rss=77792KB up=00:12 /opt/hostedtoolcache/node/24.24.0/x64/bin/node /opt/hostedtoolcache/node/24.24.0/x64/lib/node_modules/openclaw/dist/infra/sqlite-readonly-location.worker.js
+  pid=2315 rss=72028KB up=00:13 /opt/hostedtoolcache/node/24.24.0/x64/bin/node /opt/hostedtoolcache/node/24.24.0/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
+  pid=2391 rss=40004KB up=00:06 cloudflared tunnel
+  pid=2438 rss=3676KB up=00:00 bash /home/runner/.openclaw/keepalive.sh
 
 memory:
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       2.9Gi        10Gi        48Mi       2.9Gi        12Gi
+Mem:            15Gi       3.0Gi        10Gi        45Mi       2.9Gi        12Gi

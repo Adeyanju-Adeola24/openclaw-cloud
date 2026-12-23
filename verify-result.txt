@@ -1,5 +1,5 @@
 OpenClaw cloud verification
-time: 2026-12-23T11:05:21Z
+time: 2026-12-23T18:23:42Z
 
 local /health      : HTTP 200  {"ok":true,"status":"live"}
 local dashboard    : HTTP 200  39218 bytes
@@ -10,13 +10,13 @@ websocket probe    :
   OK    /ws
 
 processes:
-  pid=2271 rss=1421320KB up=00:11 openclaw-gateway 
-  pid=2367 rss=112748KB up=00:06 /opt/hostedtoolcache/node/24.24.0/x64/bin/node /opt/hostedtoolcache/node/24.24.0/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
-  pid=2338 rss=88712KB up=00:07 /opt/hostedtoolcache/node/24.24.0/x64/bin/node /opt/hostedtoolcache/node/24.24.0/x64/lib/node_modules/openclaw/dist/infra/sqlite-readonly-location.worker.js
-  pid=2324 rss=73216KB up=00:08 /opt/hostedtoolcache/node/24.24.0/x64/bin/node /opt/hostedtoolcache/node/24.24.0/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
-  pid=2352 rss=40760KB up=00:06 cloudflared tunnel
-  pid=2442 rss=3692KB up=00:00 bash /home/runner/.openclaw/keepalive.sh
+  pid=2439 rss=1536668KB up=00:13 openclaw-gateway 
+  pid=2522 rss=112424KB up=00:06 /opt/hostedtoolcache/node/24.24.0/x64/bin/node /opt/hostedtoolcache/node/24.24.0/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
+  pid=2504 rss=79656KB up=00:08 /opt/hostedtoolcache/node/24.24.0/x64/bin/node /opt/hostedtoolcache/node/24.24.0/x64/lib/node_modules/openclaw/dist/infra/sqlite-readonly-location.worker.js
+  pid=2487 rss=72352KB up=00:09 /opt/hostedtoolcache/node/24.24.0/x64/bin/node /opt/hostedtoolcache/node/24.24.0/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
+  pid=2574 rss=39608KB up=00:03 cloudflared tunnel
+  pid=2604 rss=3592KB up=00:00 bash /home/runner/.openclaw/keepalive.sh
 
 memory:
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       2.9Gi        10Gi        46Mi       2.9Gi        12Gi
+Mem:            15Gi       3.0Gi       9.8Gi        47Mi       2.9Gi        12Gi

@@ -1,5 +1,5 @@
 OpenClaw cloud verification
-time: 2026-12-27T17:37:13Z
+time: 2026-12-27T23:23:36Z
 
 local /health      : HTTP 200  {"ok":true,"status":"live"}
 local dashboard    : HTTP 200  39218 bytes
@@ -10,14 +10,13 @@ websocket probe    :
   OK    /ws
 
 processes:
-  pid=2274 rss=1489376KB up=00:13 openclaw-gateway 
-  pid=2359 rss=112380KB up=00:05 /opt/hostedtoolcache/node/24.24.0/x64/bin/node /opt/hostedtoolcache/node/24.24.0/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
-  pid=2340 rss=88592KB up=00:08 /opt/hostedtoolcache/node/24.24.0/x64/bin/node /opt/hostedtoolcache/node/24.24.0/x64/lib/node_modules/openclaw/dist/infra/sqlite-readonly-location.worker.js
-  pid=2457 rss=79072KB up=00:00 /opt/hostedtoolcache/node/24.24.0/x64/bin/node /opt/hostedtoolcache/node/24.24.0/x64/lib/node_modules/openclaw/dist/infra/sqlite-readonly-location.worker.js
-  pid=2322 rss=71676KB up=00:09 /opt/hostedtoolcache/node/24.24.0/x64/bin/node /opt/hostedtoolcache/node/24.24.0/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
-  pid=2394 rss=39936KB up=00:03 cloudflared tunnel
-  pid=2428 rss=3704KB up=00:00 bash /home/runner/.openclaw/keepalive.sh
+  pid=2265 rss=1527360KB up=00:13 openclaw-gateway 
+  pid=2349 rss=112420KB up=00:07 /opt/hostedtoolcache/node/24.24.0/x64/bin/node /opt/hostedtoolcache/node/24.24.0/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
+  pid=2327 rss=77724KB up=00:09 /opt/hostedtoolcache/node/24.24.0/x64/bin/node /opt/hostedtoolcache/node/24.24.0/x64/lib/node_modules/openclaw/dist/infra/sqlite-readonly-location.worker.js
+  pid=2313 rss=72024KB up=00:10 /opt/hostedtoolcache/node/24.24.0/x64/bin/node /opt/hostedtoolcache/node/24.24.0/x64/lib/node_modules/openclaw/dist/process/spawn-broker/worker.js
+  pid=2402 rss=39452KB up=00:03 cloudflared tunnel
+  pid=2430 rss=3652KB up=00:00 bash /home/runner/.openclaw/keepalive.sh
 
 memory:
                total        used        free      shared  buff/cache   available
-Mem:            15Gi       2.9Gi        10Gi        45Mi       2.9Gi        12Gi
+Mem:            15Gi       3.0Gi        10Gi        45Mi       2.9Gi        12Gi
